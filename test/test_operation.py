@@ -5,9 +5,10 @@ def test_add():
     assert add(-1, 1) ==0
     
 def test_sub():
-    assert sun(5,2) ==2
+    assert sub(5,2) ==2
     assert sub(4,2) ==2
     assert sub(3,5) ==-2
     assert sub(4,3) ==1
     assert sub(9,4) ==5
+
     
